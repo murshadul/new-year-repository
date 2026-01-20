@@ -1,4 +1,58 @@
 .open-sans {
     font-family: "Open Sans", sans-serif;
-    font-optical-sizing: auto
+    font-optical-sizing: auto;
+
+}
+
+body {
+    background-color: #fdf6ef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-container {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-img {
+    width: 500px;
+}
+
+.hero-content {
+    max-width: 500px;
+
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;
+    margin-bottom: 24px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 26px;
+    color: #444343;
+    margin-bottom: 32px;
+}
+
+.btn {
+    width: 160px;
+    padding: 20px 25px;
+    background-color: #F15B22;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600px;
+    border: none;
+    border-radius: 5px;
+    display: inline-block;
 }
