@@ -56,3 +56,66 @@ body {
     border-radius: 5px;
     display: inline-block;
 }
+
+
+
+.failure-container {
+    display: flex;
+    background-color: white;
+    padding-top: 297px;
+    /*border: 1px solid red;*/
+    padding-left: 215px;
+    padding-right: 322px;
+
+    .person-img {
+        max-width: 569px;
+        width: 71%;
+    }
+
+    .pera-container {
+        text-align: center;
+        padding: 226px 0px 97px 78px;
+        max-width: 416px;
+        align-items: center;
+    }
+
+    .pera-container h2 {
+        font-size: 40px;
+        font-weight: bold;
+        color: #151414;
+        margin-bottom: 24px;
+    }
+
+    .pera-container p {
+        font-size: 16px;
+        line-height: 26px;
+        color: #444343;
+    }
+
+    .failure-pera {
+        margin-bottom: 16px;
+    }
+
+    .pera-info p {
+        margin-bottom: 5px;
+
+        justify-items: start;
+    }
+
+    .plan {
+        text-align: center;
+        padding-top: 130px;
+    }
+
+    .plan-container {
+        margin: 0 auto;
+        max-width: 1141px;
+        width: 71%;
+
+    }
+
+    .life-plan {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
